@@ -1,5 +1,4 @@
 # FedWear-SHIELD
-
 **Fault-Tolerant Federated Learning with Secure Aggregation for Wearable Health Sensor Networks**
 
 FedWear-SHIELD trains one activity-recognition model across many wearable users without collecting their data. It keeps working when the deployment goes wrong in three common ways:
