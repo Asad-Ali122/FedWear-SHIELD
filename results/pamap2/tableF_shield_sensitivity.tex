@@ -1,0 +1,30 @@
+\subsection{Sensitivity of the DF-Shield Thresholds}\label{sec:res-shield-sens}
+
+Table~\ref{tab:shield-sens} changes one DF-Shield parameter at a time around its default on PAMAP2 (three seeds): the z-score threshold $\kappa$, the initial self-audit tolerance $\delta_0$ and the reputation memory $\beta_r$ (with $\theta=0.75$, so that $n^{*}=3$, 5 and 14 flagged rounds are needed for exclusion with $\beta_r=0.5$, 0.75 and 0.9; Proposition~\ref{prop:rep}). The best case measures the cost of false alarms and the worst case the benefit of detection. Across all settings, best-case macro-F1 ranges from 82.49\% to 84.08\% with an honest false-alarm rate of 10.9--24.7\%, and worst-case macro-F1 ranges from 77.35\% to 79.85\% with a detection rate of 55.2--60.0\%.
+
+\begin{table}[H]
+\caption{Sensitivity of DF-Shield on PAMAP2 (three seeds, mean): macro-F1 (\%), worst-client macro-F1 (\%), share of faulty uploads excluded (TPR, \%) and of honest uploads excluded (FPR, \%). One parameter is changed at a time.\label{tab:shield-sens}}
+\footnotesize
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.2cm}CCCCCC}
+\toprule
+ & \multicolumn{2}{c}{\textbf{Best case}} & \multicolumn{4}{c}{\textbf{Worst case}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-7}
+\textbf{Setting} & \textbf{Macro-F1} & \textbf{FPR} & \textbf{Macro-F1} & \textbf{Worst client} & \textbf{TPR} & \textbf{FPR} \\
+\midrule
+$\kappa$ $= 2$ & 83.44 & 23.9 & 78.16 & 50.70 & 59.1 & 4.3 \\
+$\kappa$ $= 2.5$ & 82.49 & 19.4 & 78.35 & 53.93 & 59.1 & 2.6 \\
+default ($\kappa=3$, $\delta_0=0.02$, $\beta_r=0.75$) & 83.47 & 19.0 & 79.18 & 54.38 & 58.6 & 2.0 \\
+$\kappa$ $= 3.5$ & 83.08 & 16.7 & 78.46 & 45.43 & 59.1 & 1.9 \\
+$\kappa$ $= 4$ & 84.07 & 15.6 & 78.23 & 52.56 & 58.6 & 0.9 \\
+\midrule
+$\delta_0$ $= 0.01$ & 82.89 & 18.5 & 78.00 & 50.28 & 58.6 & 2.3 \\
+default ($\kappa=3$, $\delta_0=0.02$, $\beta_r=0.75$) & 83.47 & 19.0 & 79.18 & 54.38 & 58.6 & 2.0 \\
+$\delta_0$ $= 0.05$ & 84.08 & 17.2 & 79.48 & 53.43 & 58.6 & 2.3 \\
+\midrule
+$\beta_r$ $= 0.5$ & 83.25 & 24.7 & 79.85 & 57.48 & 60.0 & 4.0 \\
+default ($\kappa=3$, $\delta_0=0.02$, $\beta_r=0.75$) & 83.47 & 19.0 & 79.18 & 54.38 & 58.6 & 2.0 \\
+$\beta_r$ $= 0.9$ & 83.77 & 10.9 & 77.35 & 51.82 & 55.2 & 0.4 \\
+\bottomrule
+\end{tabularx}
+\end{table}

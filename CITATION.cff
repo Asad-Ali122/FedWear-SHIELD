@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "FedWear-SHIELD: Fault-Tolerant Federated Learning with Secure Aggregation for Wearable Health Sensor Networks"
+version: 1.1.0
+license: MIT
+authors:
+  - family-names: Ali
+    given-names: Asad
+    affiliation: "Shenzhen University"
+  - family-names: Huang
+    given-names: Jianjun
+    affiliation: "Shenzhen University"
+repository-code: "https://github.com/Asad-Ali122/FedWear-SHIELD"
