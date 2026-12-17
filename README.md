@@ -147,19 +147,6 @@ Byzantine defences: coordinate-wise Median, Trimmed mean, Krum, Multi-Krum and F
 - The key agreement in RS-SecAgg is simulated in a 127-bit prime field so that experiments run quickly. A deployment would use X25519 and authenticated channels. The masking, ring arithmetic, Shamir recovery and decoding are the same as described in the paper.
 - The code simulates all clients in one process. No data leave the machine.
 
-## Citation
-
-If you use this code, please cite:
-
-```bibtex
-@article{fedwearshield2026,
-  title   = {FedWear-SHIELD: Fault-Tolerant Federated Learning with Secure Aggregation for Wearable Health Sensor Networks},
-  author  = {Ali, Asad and Huang, Jianjun},
-  journal = {Sensors},
-  year    = {2026},
-  note    = {under review}
-}
-```
 
 ## License
 
